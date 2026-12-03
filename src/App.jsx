@@ -1,12 +1,15 @@
 import { Phone } from 'lucide-react'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
+import Updates from './components/Updates'
 import About from './components/About'
 import Services from './components/Services'
+import Gallery from './components/Gallery'
 import HowItWorks from './components/HowItWorks'
 import Founder from './components/Founder'
 import Reviews from './components/Reviews'
 import Book from './components/Book'
+import Careers from './components/Careers'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import { business } from './data'
@@ -17,12 +20,15 @@ export default function App() {
       <Navbar />
       <main>
         <Hero />
+        <Updates />
         <About />
         <Services />
+        <Gallery />
         <HowItWorks />
         <Founder />
         <Reviews />
         <Book />
+        <Careers />
         <Contact />
       </main>
       <Footer />

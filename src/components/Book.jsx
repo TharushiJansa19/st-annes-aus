@@ -40,8 +40,8 @@ export default function Book() {
       <div className="relative mx-auto grid max-w-6xl items-center gap-12 px-5 lg:grid-cols-5">
         <Reveal x={-50} y={0} className="lg:col-span-2">
           <span className="inline-block rounded-full bg-white/15 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-sun">Book Us</span>
-          <h2 className="mt-4 font-display text-4xl font-bold md:text-5xl">Ready for a <span className="text-sun">spotless</span> space?</h2>
-          <p className="mt-5 text-white/80">Fill in the form for a free, no-obligation quote. We reply within one business day.</p>
+          <h2 className="mt-4 font-display text-4xl font-bold md:text-5xl">Need a <span className="text-sun">trusted</span> contractor?</h2>
+          <p className="mt-5 text-white/80">Send us the job details for a free, no-obligation quote. We reply within one business day.</p>
           <ul className="mt-6 space-y-3 text-sm">
             {['Free quotes', 'Fully insured team', 'Same-week availability'].map((t) => (
               <li key={t} className="flex items-center gap-2"><CheckCircle2 className="text-leaf" size={18} /> {t}</li>

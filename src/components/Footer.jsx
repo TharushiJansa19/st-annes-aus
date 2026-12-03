@@ -7,12 +7,12 @@ export default function Footer() {
       <div className="mx-auto grid max-w-7xl gap-10 px-5 pb-12 md:grid-cols-3">
         <div>
           <div className="inline-block rounded-xl bg-white px-4 py-2"><img src="./logo.png" alt="St Anne's Australia" className="h-12" /></div>
-          <p className="mt-4 max-w-xs text-sm">Professional cleaning for homes, businesses and car parks. Spotless spaces, every time.</p>
+          <p className="mt-4 max-w-xs text-sm">Your ad hoc trusted contractor. Sub-contract cleaning across South East Queensland.</p>
         </div>
         <div>
           <p className="mb-4 font-display text-lg font-semibold text-sun">Quick Links</p>
           <ul className="grid grid-cols-2 gap-2 text-sm">
-            {[['About', '#about'], ['Services', '#services'], ['Founder', '#founder'], ['Reviews', '#reviews'], ['Book Us', '#book'], ['Contact', '#contact']].map(([l, h]) => (
+            {[['Our Work', '#updates'], ['About', '#about'], ['Services', '#services'], ['Gallery', '#gallery'], ['Founder', '#founder'], ['Reviews', '#reviews'], ['Careers', '#careers'], ['Book Us', '#book'], ['Contact', '#contact']].map(([l, h]) => (
               <li key={h}><a href={h} className="transition hover:text-sun">{l}</a></li>
             ))}
           </ul>

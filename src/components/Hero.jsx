@@ -10,7 +10,7 @@ const word = {
 const sparkles = [['left-[15%] top-[28%]', 0], ['right-[18%] top-[55%]', 1], ['left-[45%] top-[20%]', 2], ['left-[8%] bottom-[30%]', 1.4]]
 
 export default function Hero() {
-  const lines = [['Spotless', 'Spaces.'], ['Every', 'Time.']]
+  const lines = [['Your', 'Ad Hoc'], ['Trusted', 'Contractor.']]
   return (
     <section id="home" className="relative mx-2 mt-2 flex min-h-[calc(100vh-1rem)] items-center overflow-hidden rounded-[2.5rem] bg-[radial-gradient(ellipse_at_top_right,#3b5bdb_0%,#0828b8_45%,#06155e_100%)] pb-20 pt-32 text-white sm:mx-3">
       <Bubbles />
@@ -22,9 +22,9 @@ export default function Hero() {
       <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-2">
         <div>
           <motion.span initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} className="inline-block rounded-full border border-white/30 bg-white/10 px-4 py-1.5 text-sm backdrop-blur">
-            ✨ Professional cleaning across Australia
+            ✨ Cleaning sub-contractors across South East Queensland
           </motion.span>
-          <h1 className="mt-6 font-display text-5xl leading-[1.02] md:text-8xl">
+          <h1 className="mt-6 font-display text-5xl leading-[1.02] md:text-7xl xl:text-8xl">
             {lines.map((l, li) => (
               <span key={li} className="block overflow-hidden pb-2">
                 {l.map((w, i) => (
@@ -34,7 +34,7 @@ export default function Hero() {
             ))}
           </h1>
           <motion.p initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1 }} className="mt-6 max-w-lg text-lg font-light text-white/85">
-            From pressure washing to exit cleans, St Anne's Australia makes homes, offices and car parks sparkle: reliably, safely and on time.
+            Short on crew or need a specialist? St Anne's Australia steps in as your sub-contract cleaning partner, from pressure washing and floors to carpets and exit cleans, on time and to spec.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 1.2 }} className="mt-8 flex flex-wrap gap-4">
             <ShineButton href="#book" className="bg-sun text-brand-dark shadow-lg animate-pulse-ring">Book Us <ArrowRight size={18} /></ShineButton>

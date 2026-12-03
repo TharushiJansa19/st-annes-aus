@@ -25,6 +25,8 @@
   @keyframes twinkle { 0%,100% { opacity: .15; transform: scale(.6) } 50% { opacity: 1; transform: scale(1.15) } }
 }
 
+@keyframes fill { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+
 html { scroll-behavior: smooth; }
 body { font-family: var(--font-sans); color: #1b2559; background: #fff; overflow-x: hidden; }
 section[id] { scroll-margin-top: 5rem; }

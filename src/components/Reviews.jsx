@@ -47,10 +47,7 @@ export default function Reviews() {
                   <p className="mt-5 text-lg leading-relaxed text-slate-700 md:text-xl">{r.text}</p>
                   <div className="mt-6 flex items-center gap-4">
                     <span className="flex h-12 w-12 items-center justify-center rounded-full bg-brand font-semibold text-white">{r.name[0]}</span>
-                    <div>
-                      <p className="font-semibold text-brand-dark">{r.name}</p>
-                      <p className="text-sm text-slate-500">{r.role}</p>
-                    </div>
+                    <p className="font-semibold text-brand-dark">{r.name}</p>
                   </div>
                 </motion.div>
               </AnimatePresence>

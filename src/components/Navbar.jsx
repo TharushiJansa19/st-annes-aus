@@ -4,8 +4,8 @@ import { Menu, X } from 'lucide-react'
 import { ShineButton } from './ui'
 
 const links = [
-  ['Home', '#home'], ['About', '#about'], ['Services', '#services'],
-  ['Founder', '#founder'], ['Reviews', '#reviews'], ['Contact', '#contact'],
+  ['Home', '#home'], ['Our Work', '#updates'], ['About', '#about'], ['Services', '#services'],
+  ['Founder', '#founder'], ['Reviews', '#reviews'], ['Careers', '#careers'], ['Contact', '#contact'],
 ]
 
 export default function Navbar() {
@@ -39,7 +39,7 @@ export default function Navbar() {
         <ul className="hidden items-center gap-1 lg:flex">
           {links.map(([label, href]) => (
             <li key={href}>
-              <a href={href} className={`relative rounded-full px-4 py-2 text-sm font-semibold transition-colors duration-200 ${
+              <a href={href} className={`relative rounded-full px-3 py-2 text-sm font-semibold transition-colors duration-200 ${
                 active === href
                   ? scrolled ? 'text-white' : 'text-brand-dark'
                   : scrolled ? 'text-brand-dark hover:bg-ice' : 'text-white hover:bg-white/20'

@@ -44,7 +44,7 @@ export default function Contact() {
               title="Service area map"
               loading="lazy"
               className="h-full min-h-[380px] w-full rounded-3xl border-0 shadow-2xl"
-              src="https://www.openstreetmap.org/export/embed.html?bbox=150.95%2C-33.95%2C151.4%2C-33.75&layer=mapnik"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=151.9%2C-28.3%2C153.6%2C-26.3&layer=mapnik"
             />
           </Reveal>
         </div>
